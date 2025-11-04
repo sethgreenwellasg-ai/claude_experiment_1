@@ -19,7 +19,6 @@ api_keys.txt
 *.env
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo

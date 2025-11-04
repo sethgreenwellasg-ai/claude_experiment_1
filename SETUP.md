@@ -10,7 +10,13 @@ This project is configured with:
 
 ### Activating the Virtual Environment
 
-When working in this project, activate the venv:
+**Using VSCode (Recommended):**
+VSCode will automatically activate the venv when you open the integrated terminal. This is configured in `.vscode/settings.json`.
+
+Just open the project in VSCode and the terminal will show `(venv)` automatically!
+
+**Using regular Terminal:**
+If you're using a standalone terminal, activate manually:
 
 ```bash
 source venv/bin/activate
@@ -60,20 +66,18 @@ Your API credentials are stored in `api_keys.txt`:
 
 1. Create a new folder in `~/Documents/Code/`
 2. Copy `.claude_settings.json` from this project
-3. Create virtual environment:
+3. Copy `.vscode/` folder from this project (for auto-activation in VSCode)
+4. Create virtual environment:
    ```bash
    python3.13 -m venv venv
    ```
-4. Activate venv:
-   ```bash
-   source venv/bin/activate
-   ```
-5. Install packages:
+5. Install packages (venv will auto-activate in VSCode):
    ```bash
    pip install flask requests
    ```
 6. Create `.gitignore` (copy from this project)
-7. Start coding!
+7. Open project in VSCode - venv activates automatically!
+8. Start coding!
 
 ## Creating a GitHub Repository for Your Project
 
